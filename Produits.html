@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Site d'ecomerce, berbery">
+    <title>title</title>
+    
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/monStyle.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-sm bg-light navbar-light sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+       <img 
+      src="assets/img/brand.png" 
+      alt="Logo" 
+      width="30" 
+      height="24" 
+      class="d-inline-block align-text-bottom"> 
+        ChicStore</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Produits</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="produits.html#Tous">Tous</a></li>
+            <li><a class="dropdown-item" href="produits.html#Vêtements">Vêtements</a></li>
+            <li><a class="dropdown-item" href="produits.html#Chaussures">Chaussures</a></li>
+            <li><a class="dropdown-item" href="produits.html#Accessoires">Accessoires</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-dark" href="panier.html">🛒 Panier <span class="badge bg-danger" id="compteur">0</span></a>
+    </div>
+  </div>
+</nav>
+<div class="page-titre">
+  <h1>Nos produits</h1>
+  <p>Catégorie : <strong id="titreCategorie">Tous</strong></p>
+</div>
+
+<div class="container">
+  <div class="text-center mb-4">
+    <a class="btn btn-outline-dark" href="#Tous">Tous</a>
+    <a class="btn btn-outline-dark" href="#Vêtements">Vêtements</a>
+    <a class="btn btn-outline-dark" href="#Chaussures">Chaussures</a>
+    <a class="btn btn-outline-dark" href="#Accessoires">Accessoires</a>
+  </div>
+  <div class="row" id="listeProduits"></div>
+</div>
+
+<footer>
+  <p>© 2026 ChicStore - Tous droits réservés</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+<script language="javascript" src="assets/js/bootstrap.min.js"></script>
+    <script language="javascript" src="assets/js/monScript.js"></script>
+</body>
+</html>
