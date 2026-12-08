@@ -8,16 +8,16 @@
 ![Home Page 3](screenshots/home3.png)
 
 ### 2. Produits
-![Products 1](screenshots/porduits1.png)
-![Products 2](screenshots/porduits2.png)
-![Products 3](screenshots/porduits3.png)
+![Products 1](screenshots/produits1.png)
+![Products 2](screenshots/produits2.png)
+![Products 3](screenshots/produits3.png)
 
 ### 3. Panier
 ![Shopping Cart 1](screenshots/panier1.png)
 ![Shopping Cart 2](screenshots/panier2.png)
 
 ### 4. A propos
-![About Us](screenshots/à propos.png)
+![About Us](screenshots/à%20propos.png)
 
 ### 5. Contact
 ![Contact](screenshots/contact.png)
