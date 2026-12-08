@@ -17,7 +17,7 @@
 ![Shopping Cart 2](screenshots/panier2.png)
 
 ### 4. A propos
-![About Us](screenshots/à%20propos.png)
+![About Us](screenshots/apropos.png)
 
 ### 5. Contact
 ![Contact](screenshots/contact.png)
